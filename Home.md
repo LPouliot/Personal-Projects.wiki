@@ -7,8 +7,7 @@
 * [Play with Docker classroom](https://training.play-with-docker.com/)
 * [DevOps with Docker](https://devopswithdocker.com/)
 * [How to build a basic slackbot: a beginner’s guide](https://www.freecodecamp.org/news/how-to-build-a-basic-slackbot-a-beginners-guide-6b40507db5c5/)
-* [JavaScript Discord Bot Tutorial – Code a Discord Bot And Host it for Free](https://www.freecodecamp.org/news/create-a-discord-bot-with-javascript-nodejs/)
-* [Learn to Cloud](https://learntocloud.guide/)
+* [Python Discord Bot Tutorial – Code a Discord Bot And Host it for Free](https://www.freecodecamp.org/news/create-a-discord-bot-with-python/)
 
 ## Default / Beginner Resources
 
